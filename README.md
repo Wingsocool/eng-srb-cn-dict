@@ -1,43 +1,59 @@
-# 塞尔维亚语学习词典 · Rečnik
+[English](./README.md) · [中文](./README.zh-CN.md)
 
-**Serbian–English–Chinese Dictionary** · MDX 2.0 · [Wingsocool](https://github.com/Wingsocool)
+# Rečnik · Serbian Learner’s Dictionary
 
-我制作了一部面向中文学习者的塞尔维亚语词典，收录 30,000 个词条，配有中文和英文释义、例句、搭配与语法提示。词典已在本地编译成 MDX 文件。
+**Serbian · English · Chinese** | 30,000 entries | MDX 2.0 | [Wingsocool](https://github.com/Wingsocool)
 
-**100 词条试查**　用浏览器打开 [index.html](index.html)，输入 `kuće`、`куће` 或“房子”，即可查看原形、用法和例句。示范页仅包含样词和对应的检索数据。
+I built this trilingual dictionary for English and Chinese speakers learning Serbian. I started with Serbian–English definitions, then added Simplified Chinese meanings. Each Serbian example comes with both an English and a Chinese translation. You can follow the English alone or compare the two translations to see how a word works in context.
 
-**完整版授权**　如需购买 MDX 使用授权，请发邮件至 [contact@128116.xyz](mailto:contact@128116.xyz)，说明阅读设备及个人、机构或商业用途。完整词库、构建源码和 MDX 文件不在本仓库中。
+**[Try 100 entries online](https://128116.xyz/eng-srb-cn-dict/)** · Search in Serbian (Latin or Cyrillic), English, or Chinese. The demo interface, grammar labels, and usage notes are currently in Chinese.
 
-## 从词形查到原形
+## Look up the word as you find it
 
-阅读塞语时，句子里的词经常和词典里的原形不同。这部词典将屈折词形和原形关联起来，支持拉丁字母和西里尔字母检索。遇到一个词形对应多种语法分析时，词典保留不同解释。无法输入附加符号时，也可以通过近似拼写查找。
+> **Danas radim od kuće.**  
+> I'm working from home today.  
+> 我今天在家办公。
 
-| 词典规模 | 数量 |
+Look up `kuće` or `куће` to find **kuća / кућа** (house, home · 房子，家). In this sentence, the preposition `od` takes the genitive, so `kuća` becomes `kuće`. The same spelling can also be a nominative plural. The dictionary shows possible readings so you can choose the one that fits.
+
+No Serbian keyboard? Type `kuce` without the diacritic. In the demo, you can also search for `house` or `房子` to reach the same entry.
+
+## Full edition and licensing
+
+The full edition works offline in readers that support MDX 2.0. To purchase a license, email [contact@128116.xyz](mailto:contact@128116.xyz) with your device and intended use. A personal license covers one person’s non-commercial use. Institutional, multi-user, and commercial use require a separate license.
+
+This repository contains the demo and documentation only. The full database, build scripts, and MDX file are private.
+
+## Full edition at a glance
+
+| Measure | Count |
 | --- | ---: |
-| 词条 | 30,000 |
-| 义项 | 30,349 |
-| 不重复的拉丁字母词形 | 269,669 |
-| 两套字母的精确检索键 | 539,338 |
-| 补充的近似检索键 | 88,599 |
-| MDX 检索键合计 | 627,937 |
+| Entries | 30,000 |
+| Senses | 30,349 |
+| Distinct Latin-script word forms | 269,669 |
+| Exact lookup keys across both scripts | 539,338 |
+| Additional keys for approximate matches | 88,599 |
+| Total MDX lookup keys | 627,937 |
 
-同一个词条可以通过多个拼写或词形查到，因此检索键数高于词条数。
+Several spellings and inflected forms can lead to the same entry, so the number of lookup keys exceeds the number of entries.
 
-## 成品核验记录
+## File verification
 
-本地校验程序逐块读取了 `Serbian.mdx`，检查了索引顺序、数据块校验和、正文偏移和词条内部链接。共回读 431 个索引键块、12,168 个正文块，索引与正文均为 627,937 条。文件大小为 42,082,238 字节，正文采用 UTF-8 编码。
+A local verifier read all 431 key blocks and 12,168 record blocks in `Serbian.mdx`. It checked key order, block checksums, record offsets, and internal links. The index and the content each contained 627,937 records. The file is 42,082,238 bytes and uses UTF-8 for entry text.
 
-该版本的 SHA-256 文件指纹可供日后比对原件。
+SHA-256 of the verified edition
 
 ```text
 a6e9dd39e8454e08de397894b089b8c7ae4c324b9fd531c31d437bdd9eb39772
 ```
 
-结构校验只检查文件完整性。教学文本由 AI 辅助编写和审校，尚未经过逐条人工核定。
+These checks verify file integrity. AI assisted with drafting and reviewing the learning materials. Individual entries still await human review.
 
-## 来源与使用范围
+## Sources and terms of use
 
-- Nikola Ljubešić (2019), [Inflectional lexicon srLex 1.3](https://hdl.handle.net/11356/1233), Jožef Stefan Institute, CLARIN.SI。
-- [Universal Dependencies Serbian-SET r2.17](https://github.com/UniversalDependencies/UD_Serbian-SET/tree/r2.17) 贡献者。
+- Nikola Ljubešić (2019), [Inflectional lexicon srLex 1.3](https://hdl.handle.net/11356/1233), Jožef Stefan Institute, CLARIN.SI.
+- [Universal Dependencies Serbian-SET r2.17](https://github.com/UniversalDependencies/UD_Serbian-SET/tree/r2.17) contributors.
 
-项目对开放语言数据做了筛选、同形分析合并、统计及双字母索引处理。上述开放数据及适用相同方式共享义务的改编部分遵循 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。独立享有权利的样词教学内容仅供个人非商业学习，未经书面许可不得商用或再分发。开放许可和法定例外不受影响。
+I selected and grouped records for identical forms, compiled usage counts, and indexed the data in both Serbian scripts. The open linguistic data and adaptations subject to ShareAlike remain available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+The separately protected teaching materials in the demo are for personal, non-commercial study. Commercial use or redistribution of those materials requires written permission. These restrictions do not limit rights under open licenses or statutory exceptions.
